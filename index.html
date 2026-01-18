@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio | PEDRO IMMANUEL NAIBAHO</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif; }
+    body { background: #f5f7fa; color: #333; line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+
+    .container { max-width: 1000px; margin: auto; padding: 20px; }
+
+    header { text-align: center; padding: 60px 20px; }
+    header h1 { font-size: 2.5rem; margin-bottom: 10px; }
+    header p { font-size: 1.1rem; color: #555; }
+
+    .btn-group { margin-top: 20px; }
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      margin: 5px;
+      border-radius: 6px;
+      border: 1px solid #333;
+      transition: 0.3s;
+      font-weight: bold;
+    }
+    .btn:hover { background: #333; color: #fff; }
+
+    section { margin-bottom: 50px; }
+    section h2 { font-size: 1.8rem; margin-bottom: 15px; }
+
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      margin-bottom: 20px;
+    }
+
+    .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 15px; }
+    .skill { text-align: center; padding: 15px; background: #eef1f5; border-radius: 8px; font-weight: bold; }
+
+    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+
+    footer { text-align: center; padding: 30px 10px; font-size: 0.9rem; color: #777; }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>PEDRO IMMANUEL NAIBAHO</h1>
+    <p>INFORMATICS ENGINEERING | Web Developer</p>
+
+    <div class="btn-group">
+      <a href="cv-pedro-imanuel-naibaho.pdf" class="btn" download>Download CV</a>
+      <a href="https://github.com/Pedroo09" class="btn">GitHub</a>
+      <a href="mailto:pedroinaibaho09@gmail.com" class="btn">Email</a>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <!-- ABOUT -->
+    <section>
+      <h2>Tentang Saya</h2>
+      <div class="card">
+        <p>
+          Saya adalah lulusan Teknik Informatika yang memiliki minat besar pada pengembangan
+          aplikasi web. Terbiasa menggunakan HTML, CSS, PHP, serta dasar backend dan
+          database. Siap bekerja, belajar cepat, dan berkontribusi dalam tim profesional.
+        </p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section>
+      <h2>Keahlian Teknis</h2>
+      <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">PHP</div>
+        <div class="skill">MySQL</div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section>
+      <h2>Proyek</h2>
+      <div class="projects">
+        <div class="card">
+          <h3>Website Peramalan Penjualan Menggunakan Metode Holt Winters</h3>
+          <p><strong>Teknologi:</strong> PHP, MySQL, Bootstrap</p>
+          <p>Website sederhana untuk membantu suatu unit usaha dagang untuk meramalkan penjualan.</p>
+        </div>
+
+        <div class="card">
+          <h3>Website Data Inventaris PTPN 4</h3>
+          <p><strong>Teknologi:</strong> PHP, MySQL, Bootstrap</p>
+          <p>Website sederhana untuk membantu PTPN 4 dalam mengelola data inventaris.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section>
+      <h2>Pendidikan</h2>
+      <div class="card">
+        <p><strong>S1 Teknik Informatika</strong><br>
+        Universitas Methodist Indonesia (2024)<br>
+        IPK: 3.16</p>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    © 2026 PEDRO IMMANUEL Naibaho · Portofolio 
+  </footer>
+
+</body>
+</html>
